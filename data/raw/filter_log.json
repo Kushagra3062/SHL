@@ -1,0 +1,72 @@
+{
+  "total_raw": 377,
+  "kept": 365,
+  "excluded_count": 12,
+  "exclusion_reasons": {
+    "Only key is 'Assessment Exercises' (assessment centre exercise bundle)": 1,
+    "Name ends with 'Solution' (pre-packaged Job Solution bundle)": 7,
+    "Report add-on with no duration and minimal description": 4
+  },
+  "excluded_items": [
+    {
+      "entity_id": "4219",
+      "name": "Assessment and Development Center Exercises",
+      "reason": "Only key is 'Assessment Exercises' (assessment centre exercise bundle)"
+    },
+    {
+      "entity_id": "3931",
+      "name": "Customer Service Phone Solution",
+      "reason": "Name ends with 'Solution' (pre-packaged Job Solution bundle)"
+    },
+    {
+      "entity_id": "1102",
+      "name": "DSI v1.1 Interpretation Report",
+      "reason": "Report add-on with no duration and minimal description"
+    },
+    {
+      "entity_id": "3934",
+      "name": "Entry Level Cashier Solution",
+      "reason": "Name ends with 'Solution' (pre-packaged Job Solution bundle)"
+    },
+    {
+      "entity_id": "3935",
+      "name": "Entry Level Customer Service (General) Solution",
+      "reason": "Name ends with 'Solution' (pre-packaged Job Solution bundle)"
+    },
+    {
+      "entity_id": "3936",
+      "name": "Entry Level Hotel Front Desk Solution",
+      "reason": "Name ends with 'Solution' (pre-packaged Job Solution bundle)"
+    },
+    {
+      "entity_id": "3937",
+      "name": "Entry Level Sales Solution",
+      "reason": "Name ends with 'Solution' (pre-packaged Job Solution bundle)"
+    },
+    {
+      "entity_id": "3938",
+      "name": "Entry Level Technical Support Solution",
+      "reason": "Name ends with 'Solution' (pre-packaged Job Solution bundle)"
+    },
+    {
+      "entity_id": "3930",
+      "name": "Sales & Service Phone Solution",
+      "reason": "Name ends with 'Solution' (pre-packaged Job Solution bundle)"
+    },
+    {
+      "entity_id": "3969",
+      "name": "Verify Interactive Ability Report",
+      "reason": "Report add-on with no duration and minimal description"
+    },
+    {
+      "entity_id": "3976",
+      "name": "Verify Interactive G+ Candidate Report",
+      "reason": "Report add-on with no duration and minimal description"
+    },
+    {
+      "entity_id": "3974",
+      "name": "Verify Interactive G+ Report",
+      "reason": "Report add-on with no duration and minimal description"
+    }
+  ]
+}
